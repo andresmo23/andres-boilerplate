@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-fondo: #f9f9f9;
+  --color-texto: #333;
+  --color-acento: #3498db;
+  --fuente-principal: "Roboto", sans-serif;
+  --espaciado: 1rem;
+}
+
+body {
+  font-family: var(--fuente-principal);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  padding: var(--espaciado);
+}
